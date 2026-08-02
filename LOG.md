@@ -8,3 +8,4 @@ Difficulty scale: 1 (foundational) → 5 (advanced/nuanced).
 | Date | Topic | Category | Difficulty |
 |------|-------|----------|------------|
 | 2026-07-30 | Deliberate Practice | Psychology / Coaching | 1 |
+| 2026-08-02 | The Bitter Lesson | AI | 2 |
