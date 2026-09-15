@@ -8,3 +8,4 @@ Difficulty scale: 1 (foundational) → 5 (advanced/nuanced).
 | Date | Topic | Category | Difficulty |
 |------|-------|----------|------------|
 | 2026-07-30 | Deliberate Practice | Psychology / Coaching | 1 |
+| 2026-09-15 | The OODA Loop | Coaching / Esports Strategy | 2 |
